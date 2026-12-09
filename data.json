@@ -1,0 +1,56 @@
+{
+  "clubInfo": {
+    "entity": "DSD9 Sports LLC",
+    "club": "Pickleball Kingdom Woodbridge",
+    "address": "465 Green Street, Woodbridge, NJ 07095",
+    "targetMembers": 400,
+    "targetDate": "2027-01-31",
+    "lastUpdated": "2026-12-09"
+  },
+  "memberships": {
+    "ace": { "name": "Founding Ace", "rate": 127, "annual": 1529, "count": 68 },
+    "team": { "name": "Founding Team", "rate": 247, "annual": 2959, "count": 42 },
+    "royal": { "name": "Founding Royal Family", "rate": 311, "annual": 3729, "count": 25 },
+    "weeklyTrend": [
+      { "week": "Nov 16", "total": 18 },
+      { "week": "Nov 23", "total": 45 },
+      { "week": "Nov 30", "total": 84 },
+      { "week": "Dec 07", "total": 135 }
+    ]
+  },
+  "social": [
+    { "platform": "Instagram", "handle": "@pkwoodbridge", "followers": 1420, "weeklyGain": 310 },
+    { "platform": "Facebook", "handle": "Pickleball Kingdom Woodbridge", "followers": 980, "weeklyGain": 185 },
+    { "platform": "TikTok", "handle": "@pkwoodbridge", "followers": 640, "weeklyGain": 190 },
+    { "platform": "LinkedIn", "handle": "Pickleball Kingdom Woodbridge", "followers": 310, "weeklyGain": 45 }
+  ],
+  "qrCampaigns": [
+    { "id": "QR-01", "source": "kingdom_rise_kiosk", "campaign": "woodbridge_mall_watch", "scans": 214, "signups": 34 },
+    { "id": "QR-02", "source": "instagram_bio", "campaign": "founding_400_reels", "scans": 485, "signups": 52 },
+    { "id": "QR-03", "source": "billboard_route1", "campaign": "staggered_ooh_dec", "scans": 162, "signups": 19 },
+    { "id": "QR-04", "source": "yard_signs", "campaign": "middlesex_local", "scans": 129, "signups": 16 }
+  ],
+  "tasks": [
+    { "id": 34, "phase": "Phase 1 (Nov 16–30)", "category": "Marketing", "title": "Owner story / founder video", "due": "2026-11-30", "priority": "High", "status": "Completed" },
+    { "id": 32, "phase": "Phase 2 (Dec 1–15)", "category": "Marketing", "title": "ActiveCampaign Email/SMS nurture sequences", "due": "2026-12-05", "priority": "Critical", "status": "Completed" },
+    { "id": 30, "phase": "Phase 2 (Dec 1–15)", "category": "Technology", "title": "Membership / booking / POS / CRM configuration", "due": "2026-12-15", "priority": "Critical", "status": "In Progress" },
+    { "id": 44, "phase": "Phase 2 (Dec 1–15)", "category": "Sales", "title": "Facility preview tours & Kingdom Rise Watch kiosk", "due": "2027-01-15", "priority": "High", "status": "In Progress" },
+    { "id": 8, "phase": "Phase 2 (Dec 1–15)", "category": "Membership", "title": "Founding 400 aggressive acquisition sprint", "due": "2027-01-31", "priority": "Critical", "status": "In Progress" },
+    { "id": 45, "phase": "Phase 3 (Dec 16–31)", "category": "Sales", "title": "Pre-opening year-end membership sales event", "due": "2027-01-15", "priority": "Critical", "status": "Upcoming" },
+    { "id": 36, "phase": "Phase 4 (Jan 1–17)", "category": "Events", "title": "Founders preview night", "due": "2027-01-25", "priority": "Critical", "status": "Upcoming" },
+    { "id": 37, "phase": "Phase 5 (Jan 18–31)", "category": "Events", "title": "Grand opening VIP night & Community Open House", "due": "2027-01-30", "priority": "Critical", "status": "Upcoming" }
+  ],
+  "budget": [
+    { "category": "Brand & Positioning", "allocated": 1500, "spent": 1500 },
+    { "category": "Community & Pop-Up Clinics", "allocated": 10000, "spent": 3200 },
+    { "category": "Corporate & Sponsor Outreach", "allocated": 3500, "spent": 1100 },
+    { "category": "POS / CRM / Website SEO", "allocated": 6500, "spent": 4800 },
+    { "category": "Soft & Grand Opening Events", "allocated": 10500, "spent": 1500 }
+  ],
+  "contracts": [
+    { "name": "Franchise Agreement — Pickleball Kingdom", "entity": "DSD9 Sports LLC", "status": "Executed", "notes": "15-court indoor facility license" },
+    { "name": "Commercial Lease — 465 Green Street", "entity": "DSD9 Sports LLC", "status": "Executed", "notes": "Woodbridge, NJ 07095 (Middlesex County)" },
+    { "name": "Member Waiver & Terms of Use v0.2", "entity": "DSD9 Sports LLC", "status": "Active Draft", "notes": "$100 pause admin fee; NJ governing law" },
+    { "name": "Eulerity Digital Media Ad Agreement", "entity": "DSD9 Sports LLC", "status": "Executed", "notes": "Geo-targeted Founding 400 acquisition" }
+  ]
+}
