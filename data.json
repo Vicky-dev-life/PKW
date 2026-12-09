@@ -47,6 +47,58 @@
     { "category": "POS / CRM / Website SEO", "allocated": 6500, "spent": 4800 },
     { "category": "Soft & Grand Opening Events", "allocated": 10500, "spent": 1500 }
   ],
+  "budgetEntries": [
+    {
+      "id": "EXP-001",
+      "date": "2026-10-02",
+      "category": "Brand & Positioning",
+      "vendor": "Creative & Print Studio",
+      "description": "Founding Ace / Team / Royal launch positioning & collateral",
+      "amount": 1500,
+      "paymentStatus": "Paid",
+      "notes": "Completed pre-sprint"
+    },
+    {
+      "id": "EXP-002",
+      "date": "2026-11-18",
+      "category": "Community & Pop-Up Clinics",
+      "vendor": "Middlesex Parks & Pop-Up Crew",
+      "description": "Learn-to-Play pop-up gear, paddles & court rentals",
+      "amount": 3200,
+      "paymentStatus": "Paid",
+      "notes": "Initial pop-up wave"
+    },
+    {
+      "id": "EXP-003",
+      "date": "2026-11-24",
+      "category": "Corporate & Sponsor Outreach",
+      "vendor": "Print & Sales Collateral",
+      "description": "Corporate event & sponsorship pitch decks",
+      "amount": 1100,
+      "paymentStatus": "Paid",
+      "notes": "10 employer & 50 sponsor push"
+    },
+    {
+      "id": "EXP-004",
+      "date": "2026-11-29",
+      "category": "POS / CRM / Website SEO",
+      "vendor": "Club Tech & ActiveCampaign Setup",
+      "description": "Membership booking, POS configuration & email/SMS flows",
+      "amount": 4800,
+      "paymentStatus": "Paid",
+      "notes": "In progress through Dec 15"
+    },
+    {
+      "id": "EXP-005",
+      "date": "2026-12-04",
+      "category": "Soft & Grand Opening Events",
+      "vendor": "Event Deposits & Catering",
+      "description": "Founders preview night & open house deposit",
+      "amount": 1500,
+      "paymentStatus": "Pending",
+      "notes": "Balance due Jan 2027"
+    }
+  ],
   "contracts": [
     { "name": "Franchise Agreement — Pickleball Kingdom", "entity": "DSD9 Sports LLC", "status": "Executed", "notes": "15-court indoor facility license" },
     { "name": "Commercial Lease — 465 Green Street", "entity": "DSD9 Sports LLC", "status": "Executed", "notes": "Woodbridge, NJ 07095 (Middlesex County)" },
