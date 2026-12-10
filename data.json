@@ -12,22 +12,23 @@
     "team": { "name": "Founding Team", "rate": 247, "annual": 2959, "count": 42 },
     "royal": { "name": "Founding Royal Family", "rate": 311, "annual": 3729, "count": 25 },
     "weeklyTrend": [
-      { "week": "Nov 16", "total": 18 },
-      { "week": "Nov 23", "total": 45 },
-      { "week": "Nov 30", "total": 84 },
-      { "week": "Dec 07", "total": 135 }
+      { "week": "Nov 16", "total": 9 },
+      { "week": "Nov 23", "total": 12 },
+      { "week": "Nov 30", "total": 10 },
+      { "week": "Dec 07", "total": 5 }
     ]
   },
   "social": [
-    { "platform": "Instagram", "handle": "@pkwoodbridge", "followers": 1420, "weeklyGain": 310 },
-    { "platform": "Facebook", "handle": "Pickleball Kingdom Woodbridge", "followers": 980, "weeklyGain": 185 },
-    { "platform": "TikTok", "handle": "@pkwoodbridge", "followers": 640, "weeklyGain": 190 },
+    { "platform": "Instagram", "handle": "@pkwoodbridge", "followers": 336, "weeklyGain": 43 },
+    { "platform": "Facebook", "handle": "Pickleball Kingdom Woodbridge", "followers": 0, "weeklyGain": 0 },
+    { "platform": "TikTok", "handle": "@pkwoodbridge", "followers": 41, "weeklyGain": 10 },
    ],
   "qrCampaigns": [
-    { "id": "QR-01", "source": "kingdom_rise_kiosk", "campaign": "woodbridge_mall_watch", "scans": 214, "signups": 34 },
-    { "id": "QR-02", "source": "instagram_bio", "campaign": "founding_400_reels", "scans": 485, "signups": 52 },
-    { "id": "QR-03", "source": "billboard_route1", "campaign": "staggered_ooh_dec", "scans": 162, "signups": 19 },
-    { "id": "QR-04", "source": "yard_signs", "campaign": "middlesex_local", "scans": 129, "signups": 16 }
+    { "id": "QR-01", "source": "Bill Boards", "campaign": "billboards_watch", "scans": 0, "signups": 0 },
+    { "id": "QR-02", "source": "instagram", "campaign": "founding_400_reels", "scans": 0, "signups": 0 },
+    { "id": "QR-03", "source": "eddm", "campaign": "eddm_usps", "scans": 0, "signups": 0 },
+    { "id": "QR-04", "source": "yard_signs", "campaign": "middlesex_local", "scans": 0, "signups": 0 },
+    { "id": "QR-05", "source": "fliers", "campaign": "fliers", "scans": 0, "signups": 0 }
   ],
   "tasks": [
     { "id": 34, "phase": "Phase 1 (Nov 16–30)", "category": "Marketing", "title": "Owner story / founder video", "due": "2026-11-30", "priority": "High", "status": "Completed" },
@@ -40,11 +41,11 @@
     { "id": 37, "phase": "Phase 5 (Jan 18–31)", "category": "Events", "title": "Grand opening VIP night & Community Open House", "due": "2027-01-30", "priority": "Critical", "status": "Upcoming" }
   ],
   "budget": [
-    { "category": "Brand & Positioning", "allocated": 1500, "spent": 1500 },
-    { "category": "Community & Pop-Up Clinics", "allocated": 10000, "spent": 3200 },
-    { "category": "Corporate & Sponsor Outreach", "allocated": 3500, "spent": 1100 },
-    { "category": "POS / CRM / Website SEO", "allocated": 6500, "spent": 4800 },
-    { "category": "Soft & Grand Opening Events", "allocated": 10500, "spent": 1500 }
+    { "category": "Marketing", "allocated": 20000, "spent": 18000 },
+    { "category": "Construction", "allocated": 600000, "spent": 300000 },
+    { "category": "Corporate", "allocated": 60000, "spent": 60000 },
+    { "category": "Pickleball Gear", "allocated": 5000, "spent": 1000 },
+    { "category": "Grandopening", "allocated": 20000, "spent": 0 }
   ],
   "budgetEntries": [
     {
