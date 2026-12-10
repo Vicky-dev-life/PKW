@@ -22,8 +22,7 @@
     { "platform": "Instagram", "handle": "@pkwoodbridge", "followers": 1420, "weeklyGain": 310 },
     { "platform": "Facebook", "handle": "Pickleball Kingdom Woodbridge", "followers": 980, "weeklyGain": 185 },
     { "platform": "TikTok", "handle": "@pkwoodbridge", "followers": 640, "weeklyGain": 190 },
-    { "platform": "LinkedIn", "handle": "Pickleball Kingdom Woodbridge", "followers": 310, "weeklyGain": 45 }
-  ],
+   ],
   "qrCampaigns": [
     { "id": "QR-01", "source": "kingdom_rise_kiosk", "campaign": "woodbridge_mall_watch", "scans": 214, "signups": 34 },
     { "id": "QR-02", "source": "instagram_bio", "campaign": "founding_400_reels", "scans": 485, "signups": 52 },
